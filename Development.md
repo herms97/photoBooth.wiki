@@ -14,7 +14,7 @@ Our Project idea changed from printing to a program that takes pictures and save
 
 ## Project Ideas
 ## Project inspiration
-Our group wanted to create a Photobooth and looked at the web to find inspiration to create one.  We looked at many kinds of versions of Photobooth, but we ended up with inspiration from GitHub user [sabat54i](https://github.com/sabat54i/photoboothdiy). He had a project similar in what we had in mind, with a fully functioning Photobooth with button and a printer. We didn't want the physical button and printer part so we remove them and the photos that were attached to that project. We also wanted it to be saved on the web for later use instead of printing it directly so we used Dropbox for that.
+Our group wanted to create a Photobooth and looked at the web to find inspiration to create one.  We looked at many kinds of versions of Photobooths, but we ended up with inspiration from GitHub user [sabat54i](https://github.com/sabat54i/photoboothdiy). He had a project similar in what we had in mind, with a fully functioning Photobooth with a button and a printer. We didn't want the physical button and printer part so we remove them and the photos that were attached to that project. We also wanted it to be saved on the web for later use instead of printing it directly so we used Dropbox for that.
 ## Getting to know Raspberry
 ## Plan our approach to the project
 ## Implementation
