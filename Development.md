@@ -12,7 +12,7 @@ In February we started looking for inspiration to our project and found an exist
 We therefore decided to change our original idea to the one we have developed today. Instead of using a printer and printing out the picture after you run the program we made a more simple program that doesn't use extra equipment as a printer or button but only uses the raspberry pi, its camera and a keyboard.
 Our Project idea changed from printing to a program that takes pictures and saves them before uploading them automatically to a chosen dropbox folder. The reason we chose dropbox was because of our inexperience to open source and we didn't find an similar cloud service tool that was open source that let us do the same as dropbox would. (this was added as a feature to do in contribute). we also used dropbox because it is an known and popular cloud service that the "everyday person" uses and will more likely go into.
 Its also worth mentioning that dropbox encourages others to work in open source and has several open source initiatives/tools/services.
-(you can read more about them here: https://help.dropbox.com/security/open-source-software
+(you can read more about them here: https://help.dropbox.com/security/open-source-software )
 
 ## March
 
