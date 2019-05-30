@@ -15,26 +15,22 @@ Its also worth mentioning that dropbox encourages others to work in open source 
 Towards the end of february we started to play around with raspberry and tried to figure out how it worked.
 
 ## March
-In March we continued on experimenting with the Raspberry pi. Since none of us had any previous experience with raspberry pi or any open source projects this was new to us. First off we figured we could try out the camera module on Raspberry pi.
-This was where we first started to struggle a little bit. We had issues accessing the camera module in raspberry and we couldn’t figure out why at first. After some research we found out that we had to download and update some software on the raspberry for the camera module to be able to function properly. We also found out that we had to download a lot of different software to the Raspberry for it to be able to function and work properly.
+In March we continued on experimenting with the Raspberry pi. Since none of us had any previous experience with raspberry pi or any open source projects this was new to us.
+First off we figured we could try out the camera module on Raspberry pi. This was where we first started to struggle a little bit.
+We had issues accessing the camera module in raspberry and we couldn’t figure out why at first. After some research we found out that we had to download and update some software on the raspberry for the camera module to be able to function properly. We also found out that we had to download a lot of different software to the Raspberry for it to be able to function and work properly. We understood that the raspberry pi was a small low powered computer that could easily crash with too much operations running on it.
+When we got the camera module to work, we then started to work more directly on the photo booth project.
 
 ## April
+This is the month were we got the most coding and implementing done in our project.
+We continued on implementing the features we wanted to add into our photo booth and we worked on removing the features we didn't want.
+We used the programming language Python for our project since we took inspiration from sabat54i's photo booth and his program was written in Python. None of us had coded any Python before so this was also new to us and took some time to get into.
+Our plan was to gather and work on the project every other day to work on the project so we would manage to finish it in time. Around the beginning of april we set the raspberry pi up with VNC viewer. With . VNC the Raspberry was up and running 24/7 and the group members could access the Raspberry and work on the project at all time.
+Towards the end of april our photo booth project began to look somewhat like we had imagined and we just needed the finishing touches.
 
 ## May
-
-## Project inspiration
-Our group ended up wanting to create a Photobooth and looked at the web to find inspiration to create one.    We didn't want the physical button and printer part so we remove them and the photos that were attached to that project. We also wanted it to be saved on the web for later use instead of printing it directly so we used Dropbox for that feature.
-
-## Getting to know Raspberry
-In the beginning of the semester nobody on the group had really much experience on Open Source and raspberry pi. To begin with the project, we had to find out how the raspberry worked. The group gathered and set it up so all the group members would get an understanding on how it would work.  First, we got the camera mounted on the raspberry and then we tested it to see if it would be up and running. We slowly got an understanding that the raspberry pi was a small low powered computer that could easily crash with too much operations running on it. We also figured out we had to download a lot software for each little things like download Phyton, picamera, CUPS etc.
-
-## Planning our approach to the project
-Since we went with Photo booth we had to find a photo booth inspiration associated with Open Source and raspberry pi. We spent a lot of time looking for different kinds of Photo booths.  We also had to find out what kind of features we wanted to implement to the project.
-Our plan was to gather every other day to work on this project so we would manage to finish it. In the middle of project we set the raspberry pi up so it was up and running 24/7 so people could access to it and just work on the project from home instead being gathered without getting any progress done, because only one can work on it at the time. 
-
-## Implementation
-
-## Testing
-We used the programming language Python for our project. We also had an own branch in GitHub called “testMasterXXX” where we did the testing. We cloned this branch to the raspberry pi and all changes were saved to this branch.
+In may the photo booth project started coming towards an end. What we did in may was to implement the QR code and do some finishing testing to see that our program worked properly.
+We also had an own branch in GitHub called “testMasterXXX” where we did the testing. We cloned this branch to the raspberry pi and all changes were saved to this branch so that we wouldn't do any damage to the master branch.
 Since we chose to do this project in Python, all the testing was also done in python and were ran in the shell on the raspberry pi to see if the code was working.
 
+Most of the may month was used to write and document everything that has been done during this project. We did some documentation along the way in this project, but most of the documentation and writing was done at the end.
+We also had to set up our Github repository to look good and well documented.
