@@ -34,6 +34,6 @@ Configured Dropbox, so that we could upload our images to a cloud.
 ## April
 
 Implemented automatically upload images to cloud.
-## May
 
-Implemented qr-code
+## May
+Implemented qr-code and finalized the project
