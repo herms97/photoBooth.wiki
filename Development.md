@@ -1,13 +1,16 @@
 # Development
 ## January
 ### Project Ideas
-In January we got the task at our studies at University at Agder (It and information systems studies) to make an open source project. Since non of our group were familiar to open source, we first had to learn and understand the open source conception. We learned this through lectures in our open source course (IS-213) at UiA and through searching through different open source project. The projects that first got us excited about open source were the fun hobby projects like Photo booth printer, mirrors with displays in it and other fun raspberry pi projects. We quickly decided we wanted to make something fun with a raspberry pi. The reason we wanted to use this is because we experienced getting more and more drawn into the open source world the more we looked at small fun project and think it's a great starting point to get more people interested in open source developing.
+In January we got the task at our studies at The University of Agder (It and information systems studies) to make an open source project. Since none of our group were familiar to open source, we first had to learn and understand the open source conception. We learned this through lectures in the open source course (IS-213) at UiA and through searching through different open source project. The projects that first got us excited about open source were the fun hobby projects like Photo booth printer, mirrors with displays in it and other fun raspberry pi projects. We quickly decided we wanted to make something fun with a raspberry pi. The reason we wanted to use this is because we experienced getting more and more drawn into the open source world the more we looked at small fun project and think it's a great starting point to get more people interested in open source developing.
 in the end of January we decided to make a Photo Booth that already excited and expand its possiility or make our own version of it. The first plan was to add lights that would flash when it took pictures and make custom buttons and possible make it save all the pictures. We later on changed this idea to a photo booth that saved the pictures and automatically uploaded it to a dropbox folder so everyone can access it.
 
-##February
+## February
 
 In February we found an existing open source project that looked similar to the project we wanted to create. We therefore decided to change our original idea to the one we have developed today. Instead of using a printer and printing out picture after you had run the project we made a more simple program that dosent use extra equipment as printers or buttons and only uses The raspberry pi, its camera and a keyboard.
-Our Project idea changed from printing to a program that takes pictures and saves them before uploading them automatically to a chosen dropbox folder. The reason we chose dropbox was because of our inexperience to open source and we didn't find an simulare cloud service tool that was open source that let us do the same as dropbox would. (this was added as a feature to do in contribute). we also used dropbox because it is an known and populare cloud service that the "everyday person" uses and will more likely go into
+Our Project idea changed from printing to a program that takes pictures and saves them before uploading them automatically to a chosen dropbox folder. The reason we chose dropbox was because of our inexperience to open source and we didn't find an similar cloud service tool that was open source that let us do the same as dropbox would. (this was added as a feature to do in contribute). we also used dropbox because it is an known and populare cloud service that the "everyday person" uses and will more likely go into
+
+## March
+
 
 ## Project Ideas
 ## Project inspiration
