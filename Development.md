@@ -24,7 +24,8 @@ When we got the camera module to work, we then started to work more directly on 
 This is the month were we got the most coding and implementing done in our project.
 We continued on implementing the features we wanted to add into our photo booth and we worked on removing the features we didn't want.
 We used the programming language Python for our project since we took inspiration from sabat54i's photo booth and his program was written in Python. None of us had coded any Python before so this was also new to us and took some time to get into.
-Our plan was to gather and work on the project every other day to work on the project so we would manage to finish it in time. Around the beginning of april we set the raspberry pi up with VNC viewer. With . VNC the Raspberry was up and running 24/7 and the group members could access the Raspberry and work on the project at all time.
+Our plan was to gather and work on the project every other day to work on the project so we would manage to finish it in time. Around the beginning of april we set the raspberry pi up with VNC viewer. With VNC viewer the Raspberry was up and running 24/7 and the group members could access the Raspberry and work on the project at all time.
+We also spent a lot of time creating all the graphics that is meant to help and guide the user step by step when using the program and to let the user know what is going on when the program is running.
 Towards the end of april our photo booth project began to look somewhat like we had imagined and we just needed the finishing touches.
 
 ## May
