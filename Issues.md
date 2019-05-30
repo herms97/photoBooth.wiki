@@ -26,3 +26,4 @@ Another problem is also relevant for version control.
 A developer mistake we made in GitHub was not branching out the developer branch (testMasterXXX) from the master branch, making it harder to merge to master branch at the end of project and forcing us to copy files from the developer branch (testMasterXXX) and push the files up from master. This makes version control look bad from an outside perspective. 
 
 This is the reason we kept the testMasterXXX branch (developer branch), so non developers can se our version control.
+![Alt text](https://i.gyazo.com/259c9ce530849e1fdaa5c852294f8bc8.png)
