@@ -13,7 +13,6 @@ Our Project idea changed from printing to a program that takes pictures and save
 
 
 ## Project Ideas
-In the beginning of the semester we had to find ideas for a project in Open Souce. The group looked for insperation in the community and looked at thing we actually would use. Photobooth was some of the first thoughts and that is something all in the group have some association with. One of the clubs in Kristiansand, Heidis bier bar have one in their bar where the customers can use it whenever they want. This idea were something we would go further with and we ended up with going for this idea.
 ## Project inspiration
 Our group ended up wanting to create a Photobooth and looked at the web to find inspiration to create one.  We looked at many kinds of versions of Photobooths, but we ended up with inspiration from GitHub user [sabat54i](https://github.com/sabat54i/photoboothdiy). He had a project similar in what we had in mind, with a fully functioning Photobooth with a button and a printer. We didn't want the physical button and printer part so we remove them and the photos that were attached to that project. We also wanted it to be saved on the web for later use instead of printing it directly so we used Dropbox for that feature.
 ## Getting to know Raspberry
