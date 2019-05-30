@@ -10,11 +10,17 @@ The first plan was to add lights that would flash when it took pictures and make
 ## February
 In February we started looking for inspiration to our project and found an existing open source project that looked pretty similar to the project we wanted to create. We looked at many kinds of versions of photo booths, but we ended up with taking inspiration from GitHub user sabat54i's [photo booth](https://github.com/sabat54i/photoboothdiy). He had a project similar in what we had in mind, with a fully functioning Photo booth with a button and a printer.
 We therefore decided to change our original idea to the one we have developed today. Instead of using a printer and printing out the picture after you run the program we made a more simple program that doesn't use extra equipment as a printer or button but only uses the raspberry pi, its camera and a keyboard.
-Our Project idea changed from printing to a program that takes pictures and saves them before uploading them automatically to a chosen dropbox folder. The reason we chose dropbox was because of our inexperience to open source and we didn't find an similar cloud service tool that was open source that let us do the same as dropbox would. (this was added as a feature to do in contribute). we also used dropbox because it is an known and popular cloud service that the "everyday person" uses and will more likely go into.
-Its also worth mentioning that dropbox encourages others to work in open source and has several open source initiatives/tools/services.
-(you can read more about them here: https://help.dropbox.com/security/open-source-software )
+Our Project idea changed from printing to a program that takes pictures and saves them before uploading them automatically to a chosen dropbox folder. The reason we chose dropbox was because of our inexperience to open source and we didn't find an similar cloud service tool that was open source that let us do the same as dropbox would. (this was added as a feature to do in contribute). we also used dropbox because it is an known and popular cloud service that the "everyday person" uses and are more likely willing to use.
+Its also worth mentioning that dropbox encourages others to work in open source and has several open source initiatives/tools/services. (you can read more about them here: https://help.dropbox.com/security/open-source-software )
+Towards the end of february we started to play around with raspberry and tried to figure out how it worked.
 
 ## March
+In March we continued on experimenting with the Raspberry pi. Since none of us had any previous experience with raspberry pi or any open source projects this was new to us. First off we figured we could try out the camera module on Raspberry pi.
+This was where we first started to struggle a little bit. We had issues accessing the camera module in raspberry and we couldn’t figure out why at first. After some research we found out that we had to download and update some software on the raspberry for the camera module to be able to function properly. We also found out that we had to download a lot of different software to the Raspberry for it to be able to function and work properly.
+
+## April
+
+## May
 
 ## Project inspiration
 Our group ended up wanting to create a Photobooth and looked at the web to find inspiration to create one.    We didn't want the physical button and printer part so we remove them and the photos that were attached to that project. We also wanted it to be saved on the web for later use instead of printing it directly so we used Dropbox for that feature.
