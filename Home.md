@@ -11,4 +11,5 @@ The Development page explains what we did over time with the project. from proje
 ## [Changelog](https://github.com/herms97/photoBooth/wiki/Changelog)
 The Changelog page explains work that has been done and changes to source code.
 
-
+## [Issues](https://github.com/herms97/photoBooth/wiki/Issues)
+The Issues page explains our issues/problems through the project and the difficulties we found with developing an open source project for the first time.
