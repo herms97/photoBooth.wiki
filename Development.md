@@ -20,3 +20,6 @@ Since we went with Photobooth we had to find a photobooth inspiration associated
 Our plan was to gather every other day to work on this project so we would manage to finish it. In the middle of project we set the raspberry pi up so it was up and running 24/7 so people could access to it and just work on the project from home instead being gathered without getting any progress done, because only one can work on it at the time. 
 ## Implementation
 ## Testing
+We used the programming language Python for our project. We also had an own branch in GitHub called “testMasterXXX” where we did the testing. We cloned this branch to the raspberry pi and all changes were saved to this branch.
+Since we choose to have this project in Python, all the testing was also done in python and were run on the shell in the raspberry pi to see if the code were correct.
+
